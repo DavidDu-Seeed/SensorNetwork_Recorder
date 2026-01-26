@@ -1,0 +1,746 @@
+{
+    "114993073": {
+        "name": "SenseCAP Card Tracker T1000-A",
+        "type": "T1000"
+    },
+    "114993106": {
+        "name": "SenseCAP Card Tracker T1000-B",
+        "type": "T1000"
+    },
+    "114993207": {
+        "name": "Card Tracker White Label T1000-A",
+        "type": "T1000"
+    },
+    "114993208": {
+        "name": "Card Tracker White Label T1000-B",
+        "type": "T1000"
+    },
+    "321010822": {
+        "name": "USB Cable;Type A to 2P with magnetic type-White-1000mm",
+        "type": "T1000配件"
+    },
+    "114993591": {
+        "name": "SenseCAP Card Tracker T1000-E for LoRaWAN",
+        "type": "T1000-E"
+    },
+    "114993533": {
+        "name": "Card Tracker T1000-A&B Charger Tool with 3D-Printed Case",
+        "type": "T1000配件"
+    },
+    "114993168": {
+        "name": "Leather Keychain",
+        "type": "T1000配件"
+    },
+    "114993169": {
+        "name": "Nylon Lanyard",
+        "type": "T1000配件"
+    },
+    "113991194": {
+        "name": "Indoor Bluetooth Beacon",
+        "type": "蓝牙Beacon"
+    },
+    "113991456": {
+        "name": "Outdoor Bluetooth Beacon",
+        "type": "蓝牙Beacon"
+    },
+    "100085893": {
+        "name": "Bluetooth Beacon BC03",
+        "type": "蓝牙Beacon"
+    },
+    "100082900": {
+        "name": "SenseCAP Asset Tracker T2000-A",
+        "type": "T2000"
+    },
+    "100057727": {
+        "name": "SenseCAP Asset Tracker T2000-B",
+        "type": "T2000"
+    },
+    "100087298": {
+        "name": "SenseCAP Asset Tracker T2000-C",
+        "type": "T2000"
+    },
+    "114993393": {
+        "name": "Loko GPS Tracker",
+        "type": "GPS tracker"
+    },
+    "114993639": {
+        "name": "Loko Air",
+        "type": "GPS tracker"
+    },
+    "114993369": {
+        "name": "SenseCAP Card Tracker T1000-E for Meshtastic",
+        "type": "T1000-E"
+    },
+    "102010611": {
+        "name": "XIAO ESP32S3 for Meshtastic & LoRa",
+        "type": "XIAO ESP32S3开发套件"
+    },
+    "113110064": {
+        "name": "XIAO ESP32S3 for Meshtastic & LoRa with 3D-Printed Enclosure",
+        "type": "XIAO ESP32S4开发套件"
+    },
+    "102010710": {
+        "name": "XIAO nRF52840 & Wio-SX1262 Kit for Meshtastic",
+        "type": "XIAO nRF52840开发套件"
+    },
+    "114993534": {
+        "name": "Card Tracker T1000-E Charger Accessory",
+        "type": "T1000配件"
+    },
+    "110992184": {
+        "name": "Physis_T1000E_ChargingPuck",
+        "type": "T1000配件"
+    },
+    "110992185": {
+        "name": "Physis T1000E Frame",
+        "type": "T1000配件"
+    },
+    "114993370": {
+        "name": "Wio Tracker 1110 Dev Board for Meshtastic",
+        "type": "WM1110开发板"
+    },
+    "114993532": {
+        "name": "SenseCAP Indicator for Meshtastic® & LoRa®",
+        "type": "Indicator"
+    },
+    "114993643": {
+        "name": "SenseCAP Solar Node P1 for Meshtastic & LoRa",
+        "type": "太阳能节点"
+    },
+    "114993633": {
+        "name": "SenseCAP Solar Node P1-Pro for Meshtastic",
+        "type": "太阳能节点"
+    },
+    "114993648": {
+        "name": "Wio Tracker L1",
+        "type": "L1开发板"
+    },
+    "114993649": {
+        "name": "Wio Tracker L1 Pro",
+        "type": "L2开发板"
+    },
+    "114993653": {
+        "name": "Wio Tracker L1 Lite",
+        "type": "L3开发板"
+    },
+    "114993654": {
+        "name": "Wio Tracker L1 E-ink",
+        "type": "L4开发板"
+    },
+    "318020611": {
+        "name": "Fiberglass Antenna; 858-878MHz 8dBi-1300mm",
+        "type": "玻璃钢天线"
+    },
+    "318020613": {
+        "name": "Fiberglass Antenna, 900-930MHz, 7dBi, 920mm",
+        "type": "玻璃钢天线"
+    },
+    "318020652": {
+        "name": "Fiberglass Antenna Kit; 902-928MHz-3dBi with Antenna Base",
+        "type": "玻璃钢天线"
+    },
+    "318020691": {
+        "name": "Fiberglass Antenna; 902-928MHz; 5.8dBi; 800mm",
+        "type": "玻璃钢天线"
+    },
+    "318020692": {
+        "name": "Fiberglass Antenna Kit; 863-870MHz; 8dBi; 1300mm",
+        "type": "玻璃钢天线"
+    },
+    "318020693": {
+        "name": "Fiberglass Antenna Kit; 902-928MHz; 8dBi; 1300mm",
+        "type": "玻璃钢天线"
+    },
+    "318020708": {
+        "name": "Fiberglass Antenna Kit with base; 860-930MHz-3dBi-360mm",
+        "type": "玻璃钢天线"
+    },
+    "321990397": {
+        "name": "射频线,UF.L转SMA-K,线材1.13镀银线,线长120mm,防水垫圈",
+        "type": "天线转接线"
+    },
+    "318020269": {
+        "name": "External Antenna;868MHz-L195mm-black-folding antena With Male SMA-J",
+        "type": "胶棒天线"
+    },
+    "110991765": {
+        "name": "LoRa Indoor Antenna Kit; 860-930MHz; 3dBi; 295mm",
+        "type": "胶棒天线"
+    },
+    "318020389": {
+        "name": "External Antenna 915MHZ-2.6dBi;SMA-L195mm-可弯折",
+        "type": "胶棒天线"
+    },
+    "321990875": {
+        "name": "RF Cable; N Female to RP-SMA Male-CFD400-Black-1m",
+        "type": "天线转接线"
+    },
+    "102991154": {
+        "name": "SenseCAP Outdoor Gateway - LoRaWAN EU868",
+        "type": "户外网关"
+    },
+    "102991155": {
+        "name": "SenseCAP Outdoor Gateway - LoRaWAN US915",
+        "type": "户外网关"
+    },
+    "102991375": {
+        "name": "SenseCAP Outdoor Gateway - LoRaWAN AS923",
+        "type": "户外网关"
+    },
+    "114992548": {
+        "name": "SenseCAP Outdoor Gateway - LoRaWAN AU915",
+        "type": "户外网关"
+    },
+    "114992981": {
+        "name": "SenseCAP Multi-Platform LoRaWAN Indoor Gateway(SX1302) - EU868",
+        "type": "M2网关"
+    },
+    "114992982": {
+        "name": "SenseCAP Multi-Platform LoRaWAN Indoor Gateway(SX1302) - US915",
+        "type": "M2网关"
+    },
+    "114992983": {
+        "name": "SenseCAP Multi-Platform LoRaWAN Indoor Gateway(SX1302) - AS923",
+        "type": "M2网关"
+    },
+    "114993135": {
+        "name": "SenseCAP Multi-Platform LoRaWAN Indoor Gateway(SX1302) - AU915 (Australia)",
+        "type": "M2网关"
+    },
+    "114993088": {
+        "name": "SenseCAP Multi-Platform LoRaWAN Indoor Gateway(SX1302) - AS923 (Japan)",
+        "type": "M2网关"
+    },
+    "114993079": {
+        "name": "SenseCAP Multi-Platform LoRaWAN Indoor Gateway(SX1302-4G) - US915",
+        "type": "M2网关"
+    },
+    "114993080": {
+        "name": "SenseCAP Multi-Platform LoRaWAN Indoor Gateway(SX1302-4G) - EU868",
+        "type": "M2网关"
+    },
+    "110991747": {
+        "name": "SenseCAP Outdoor Enclosure",
+        "type": "nan"
+    },
+    "114993166": {
+        "name": "SenseCAP LoRaWAN Starter Kit - EU868",
+        "type": "M2网关套件"
+    },
+    "114993167": {
+        "name": "SenseCAP LoRaWAN Starter Kit - US915",
+        "type": "M2网关套件"
+    },
+    "114992867": {
+        "name": "SenseCAP S2101",
+        "type": "二代节点"
+    },
+    "114992868": {
+        "name": "SenseCAP S2102",
+        "type": "二代节点"
+    },
+    "114992869": {
+        "name": "SenseCAP S2103",
+        "type": "二代节点"
+    },
+    "114992870": {
+        "name": "SenseCAP S2104",
+        "type": "二代节点"
+    },
+    "114992871": {
+        "name": "SenseCAP S2105",
+        "type": "二代节点"
+    },
+    "101070001": {
+        "name": "SenseCAP S2106",
+        "type": "二代节点"
+    },
+    "101070021": {
+        "name": "SenseCAP S2108 Soil Moisture, Temperature and Pore EC Sensor",
+        "type": "二代节点"
+    },
+    "114993078": {
+        "name": "SenseCAP S2107 Temperature Sensor",
+        "type": "二代节点"
+    },
+    "314010819": {
+        "name": "PT1000 Temperature Sensor",
+        "type": "温度传感器"
+    },
+    "114992872": {
+        "name": "SenseCAP S2100 LoRaWAN Data Logger",
+        "type": "Data Logger"
+    },
+    "114992988": {
+        "name": "Junction Box Kit",
+        "type": "接线盒"
+    },
+    "101990961": {
+        "name": "SenseCAP S2120 LoRaWAN 8-in-1 Weather Sensor",
+        "type": "S2120"
+    },
+    "101990962": {
+        "name": "SenseCAP A1101 - LoRaWAN Vision AI Sensor",
+        "type": "A1101"
+    },
+    "101991343": {
+        "name": "SenseCAP A1102 - LoRaWAN Vision AI Sensor",
+        "type": "A1102"
+    },
+    "114992986": {
+        "name": "SenseCAP S2110 Grove to MODBUS RS485 Converter",
+        "type": "S2110"
+    },
+    "113990756": {
+        "name": "LHT65N LoRaWAN Temperature & Humidity Sensor - 868MHz",
+        "type": "Dragino外购品"
+    },
+    "113990755": {
+        "name": "LHT65N LoRaWAN Temperature & Humidity Sensor - 915MHz",
+        "type": "Dragino外购品"
+    },
+    "113990820": {
+        "name": "LSN50-V2 -- Waterproof Long Range Wireless LoRa Sensor Node - Support 868MHz Frequency",
+        "type": "Dragino外购品"
+    },
+    "114992158": {
+        "name": "LT-22222-L LoRa I/O Controller - Support EU868MHz Frequency",
+        "type": "Dragino外购品"
+    },
+    "114992157": {
+        "name": "LT-22222-L LoRa I/O Controller - Support US915MHz Frequency",
+        "type": "Dragino外购品"
+    },
+    "101990921": {
+        "name": "LoRaWAN Door and Window Sensor - EU868",
+        "type": "Dragino外购品"
+    },
+    "101990922": {
+        "name": "LoRaWAN Door and Window Sensor - US915",
+        "type": "Dragino外购品"
+    },
+    "101990941": {
+        "name": "LoRaWAN Water Leak Sensor - EU868",
+        "type": "Dragino外购品"
+    },
+    "101990942": {
+        "name": "LoRaWAN Water Leak Sensor - US915",
+        "type": "Dragino外购品"
+    },
+    "101990983": {
+        "name": "Indoor LoRaWAN Air Temperature and Humidity Sensor - EU868",
+        "type": "Dragino外购品"
+    },
+    "101990984": {
+        "name": "Indoor LoRaWAN Air Temperature and Humidity Sensor - US915",
+        "type": "Dragino外购品"
+    },
+    "114992865": {
+        "name": "Wio-WM1110 Module (LR1110 and nRF52840)",
+        "type": "WM1110模组"
+    },
+    "114993082": {
+        "name": "Wio-WM1110 Dev Kit",
+        "type": "WM1110开发板"
+    },
+    "114993186": {
+        "name": "Wio Tracker 1110 Dev Board",
+        "type": "WM1110开发板"
+    },
+    "317990687": {
+        "name": "Wio-E5 Wireless Module (Bulk)-28P",
+        "type": "E5模组"
+    },
+    "317990829": {
+        "name": "Wio-E5 Wireless Module (Tape Reel Package)",
+        "type": "E5模组"
+    },
+    "113990939": {
+        "name": "Wio-E5 mini (STM32WLE5JC) Dev Board",
+        "type": "E5开发板"
+    },
+    "113990934": {
+        "name": "Wio-E5 Dev Kit",
+        "type": "E5开发板"
+    },
+    "114993120": {
+        "name": "Wio-E5-LE Wireless Module (Bulk) - STM32WLE5JC",
+        "type": "E5模组"
+    },
+    "114993121": {
+        "name": "Wio-E5-LE Wireless Module (Tape Reel) - STM32WLE5JC",
+        "type": "E5模组"
+    },
+    "113991156": {
+        "name": "Wio-E5-LE mini Dev Board (STM32WLE5JC)",
+        "type": "E5开发板"
+    },
+    "113991157": {
+        "name": "Wio-E5-LE Dev Kit (STM32WLE5JC)",
+        "type": "E5开发板"
+    },
+    "114993390": {
+        "name": "Wio-SX1262 Wireless Module",
+        "type": "SX1262模组"
+    },
+    "113991436": {
+        "name": "Wio-SX1262 Wireless Module without IPEX （Tape Reel）",
+        "type": "SX1262模组"
+    },
+    "113010003": {
+        "name": "Wio-SX1262 for XIAO",
+        "type": "SX1262模组"
+    },
+    "113991415": {
+        "name": "Wio-LR1121(with IPEX antenna connector)",
+        "type": "LR1121模组"
+    },
+    "113991457": {
+        "name": "Wio-LR1121(without IPEX antenna connector)",
+        "type": "LR1121模组"
+    },
+    "114992549": {
+        "name": "Wio-WM1302 Long Range Gateway Module(SPI) - EU868",
+        "type": "WM1302模组"
+    },
+    "114993268": {
+        "name": "Wio-WM1302 Long Range Gateway Module without SX1262(SPI) - EU868",
+        "type": "WM1302模组"
+    },
+    "114992628": {
+        "name": "Wio-WM1302 LoRaWAN Gateway Module(USB) - EU868",
+        "type": "WM1302模组"
+    },
+    "114992969": {
+        "name": "Wio-WM1302 LoRaWAN Gateway Module without SX1262(SPI) - US915",
+        "type": "WM1302模组"
+    },
+    "114992991": {
+        "name": "Wio-WM1302 LoRaWAN Gateway Module without SX1262(USB) - US915",
+        "type": "WM1302模组"
+    },
+    "100021717": {
+        "name": "Wio-WM1302 LoRaWAN Gateway Module (SPI) - AS923",
+        "type": "WM1302模组"
+    },
+    "113100022": {
+        "name": "WM1302 Pi Hat",
+        "type": "Pi-HAT"
+    },
+    "114992170": {
+        "name": "4G Sensor Hub - Global",
+        "type": "4G Hub"
+    },
+    "114992171": {
+        "name": "4G Sensor Hub - Global - DC Only",
+        "type": "4G Hub"
+    },
+    "206001060": {
+        "name": "RS485 1-to-4 Cable",
+        "type": "4G Hub配件"
+    },
+    "114992711": {
+        "name": "Solar Panel PV-12W -with mounting bracket",
+        "type": "4G Hub配件"
+    },
+    "321990796": {
+        "name": "RS485 Extension Cable -5 m -5 wires connector",
+        "type": "4G Hub配件"
+    },
+    "100040133": {
+        "name": "太阳能供电系统60W-30Ah",
+        "type": "4G Hub配件"
+    },
+    "320991108": {
+        "name": "电缆插头;威浦 SP1312/S5,5芯插针插头,D18.5x48mm,线缆孔径D4-D6.5,螺纹锁紧,IP68,外壳塑胶,接触件铜镀金,使用温度-40至85度,电流5A",
+        "type": "4G Hub配件"
+    },
+    "101991028": {
+        "name": "SenseCAP CO2, Temperature and Humidity Sensor with RS485&SDI-12",
+        "type": "CO2传感器"
+    },
+    "101991029": {
+        "name": "SenseCAP CO2, Temperature and Humidity Sensor with RS485&SDI-12 - Connector",
+        "type": "CO3传感器"
+    },
+    "101990668": {
+        "name": "RS485 Soil Moisture & Temperature Sensor (S-Soil MT-02A)",
+        "type": "土壤温湿度传感器"
+    },
+    "314990620": {
+        "name": "RS485 Soil Moisture & Temperature Sensor - Connector",
+        "type": "土壤温湿度传感器"
+    },
+    "101990667": {
+        "name": "RS485 Soil Moisture & Temperature & EC Sensor (S-Soil MT EC-02A)",
+        "type": "土壤电导率传感器"
+    },
+    "314990621": {
+        "name": "RS485 Soil Moisture & Temperature & EC Sensor - Connector",
+        "type": "土壤电导率传感器"
+    },
+    "101990864": {
+        "name": "Soil Temperature, Moisture and EC Sensor",
+        "type": "土壤电导率传感器"
+    },
+    "101991241": {
+        "name": "RS485 Soil Substrate Moisture, EC, Temperature Sensor",
+        "type": "土壤电导率传感器"
+    },
+    "101990666": {
+        "name": "RS485 pH Sensor (S-pH-01A)",
+        "type": "pH传感器"
+    },
+    "314990622": {
+        "name": "RS485 pH Sensor - Connector",
+        "type": "pH传感器"
+    },
+    "314990618": {
+        "name": "Water Leak Detector (S-WL-01A)",
+        "type": "液位传感器"
+    },
+    "314990619": {
+        "name": "Liquid Level Sensor (S-LL-01A)",
+        "type": "液位传感器"
+    },
+    "101990860": {
+        "name": "RS485 Liquid Level Sensor - Connector",
+        "type": "液位传感器"
+    },
+    "314990733": {
+        "name": "PAR Sensor - RS485",
+        "type": "PAR传感器"
+    },
+    "314990735": {
+        "name": "PAR Sensor - RS485 - Connector",
+        "type": "PAR传感器"
+    },
+    "101991047": {
+        "name": "Total Radiation Sensor -RS485 Connector",
+        "type": "PAR传感器"
+    },
+    "101991048": {
+        "name": "UV Sensor - RS485 Connector",
+        "type": "UV传感器"
+    },
+    "101990982": {
+        "name": "RS485 Multi-Depth Soil Moisture, Temperature and EC Sensor - Connector",
+        "type": "土壤电导率传感器"
+    },
+    "314990634": {
+        "name": "EC & TDS Sensor",
+        "type": "土壤TDS传感器"
+    },
+    "314990742": {
+        "name": "EC & TDS Sensor - Connector",
+        "type": "土壤TDS传感器"
+    },
+    "314990737": {
+        "name": "Leaf Temperature and Humidity Sensor",
+        "type": "叶面温湿度传感器"
+    },
+    "314990738": {
+        "name": "Leaf Temperature and Humidity Sensor - Connector",
+        "type": "叶面温湿度传感器"
+    },
+    "314990739": {
+        "name": "Light Intensity Sensor",
+        "type": "光照强度传感器"
+    },
+    "314990740": {
+        "name": "Light Intensity Sensor - Connector",
+        "type": "光照强度传感器"
+    },
+    "101990760": {
+        "name": "Rain Gauge RG-9",
+        "type": "雨量传感器"
+    },
+    "114992321": {
+        "name": "Rain Gauge RG-15",
+        "type": "雨量传感器"
+    },
+    "314990633": {
+        "name": "RS485 Dissolved Oxygen Sensor - Connector",
+        "type": "溶解氧传感器"
+    },
+    "101990793": {
+        "name": "RS485 Turbidity Sensor - Connector",
+        "type": "浊度传感器"
+    },
+    "101990862": {
+        "name": "RS485 NH3, Temperature and Humidity  Sensor - Connector",
+        "type": "NH3传感器"
+    },
+    "101990863": {
+        "name": "RS485 H2S, Temperature and Humidity  Sensor -Connector",
+        "type": "H2S传感器"
+    },
+    "114992222": {
+        "name": "Solar Radiation Shield for Outdoor Sensor Protection-A10",
+        "type": "传感器配件"
+    },
+    "101990881": {
+        "name": "RS485 Temperature and Humidity Sensor",
+        "type": "空气温湿度传感器"
+    },
+    "101990882": {
+        "name": "RS485 Temperature and Humidity Sensor - Connector",
+        "type": "空气温湿度传感器"
+    },
+    "101991101": {
+        "name": "RS485 Air Temperature, Humidity and Pressure Sensor",
+        "type": "空气温湿度传感器"
+    },
+    "101991041": {
+        "name": "RS485 750cm Ultrasonic Level Sensor",
+        "type": "液位传感器"
+    },
+    "101991042": {
+        "name": "RS485 500cm Ultrasonic Level Sensor",
+        "type": "液位传感器"
+    },
+    "101991043": {
+        "name": "TTL Level Ultrasonic Level Sensor",
+        "type": "液位传感器"
+    },
+    "101991044": {
+        "name": "SenseCAP S200 Wind Speed and Direction Sensor",
+        "type": "S200"
+    },
+    "101991021": {
+        "name": "SenseCAP S500 5-in-1 Compact Weather Station",
+        "type": "S500"
+    },
+    "101991022": {
+        "name": "SenseCAP S700 7-in-1 Compact Weather Station",
+        "type": "S700"
+    },
+    "101991023": {
+        "name": "SenseCAP S800 8-in-1 Compact Weather Station",
+        "type": "S800"
+    },
+    "101991024": {
+        "name": "SenseCAP S1000 10-in-1 Compact Weather Station",
+        "type": "S1000"
+    },
+    "101991025": {
+        "name": "SenseCAP S1000 10-in-1 Compact Weather Station -Carbon Monitoring",
+        "type": "S1000"
+    },
+    "101991103": {
+        "name": "SenseCAP S1000 10-in-1 Compact Weather Station-Solar Radiation",
+        "type": "S1000"
+    },
+    "101991050": {
+        "name": "SenseCAP S700 7-in-1 Compact Weather Station-Radar Rain",
+        "type": "S700"
+    },
+    "101991102": {
+        "name": "SenseCAP S700 7-in-1 Compact Weather Station-Solar Radiation",
+        "type": "S700"
+    },
+    "101991141": {
+        "name": "SenseCAP S700 7-in-1 Compact Weather Station(Solar Radiation&Radar Rain)",
+        "type": "S700"
+    },
+    "110991806": {
+        "name": "Weather Station Crossarm Bracket",
+        "type": "多合一气象站配件"
+    },
+    "110991807": {
+        "name": "SenseCAP ONE Mounting Bracket Flange",
+        "type": "多合一气象站配件"
+    },
+    "110991865": {
+        "name": "SenseCAP M4",
+        "type": "M4网关"
+    },
+    "110991884": {
+        "name": "SenseCAP M4 - EU868",
+        "type": "M4网关"
+    },
+    "110991885": {
+        "name": "SenseCAP M4 - US915",
+        "type": "M4网关"
+    },
+    "114993083": {
+        "name": "SenseCAP M4 Helium Redemption Card",
+        "type": "M4网关"
+    },
+    "114993084": {
+        "name": "SenseCAP M4 Square - Helium Kit EU868",
+        "type": "M4网关"
+    },
+    "114993098": {
+        "name": "SenseCAP M4 Square - Helium Kit US915",
+        "type": "M4网关"
+    },
+    "114992751": {
+        "name": "SenseCAP M2 LoRaWAN Indoor Gateway(SX1302) - EU868",
+        "type": "M2网关 for Helium"
+    },
+    "114992752": {
+        "name": "SenseCAP M2 LoRaWAN Indoor Gateway(SX1302) - US915",
+        "type": "M2网关 for Helium"
+    },
+    "114992955": {
+        "name": "SenseCAP M2 LoRaWAN Indoor Gateway(SX1302) - AS923",
+        "type": "M2网关 for Helium"
+    },
+    "114992808": {
+        "name": "SenseCAP M2 LoRaWAN Indoor Gateway(SX1302) - AU915 (Australia)",
+        "type": "M2网关 for Helium"
+    },
+    "114992826": {
+        "name": "SenseCAP M2 LoRaWAN Indoor Gateway(SX1302-4G) - EU868",
+        "type": "M2网关 for Helium"
+    },
+    "114992828": {
+        "name": "SenseCAP M2 LoRaWAN Indoor Gateway(SX1302-4G) - US915",
+        "type": "M2网关 for Helium"
+    },
+    "114992951": {
+        "name": "SenseCAP PoE Injector (48V) EU",
+        "type": "POE转换器"
+    },
+    "114992952": {
+        "name": "SenseCAP PoE Injector (48V) US",
+        "type": "POE转换器"
+    },
+    "114993068": {
+        "name": "SenseCAP Indicator D1",
+        "type": "Indicator"
+    },
+    "114993069": {
+        "name": "SenseCAP Indicator D1S",
+        "type": "Indicator"
+    },
+    "114993070": {
+        "name": "SenseCAP Indicator D1L",
+        "type": "Indicator"
+    },
+    "114993071": {
+        "name": "SenseCAP Indicator D1Pro",
+        "type": "Indicator"
+    },
+    "113991315": {
+        "name": "SenseCAP Watcher W1-A",
+        "type": "Watcher"
+    },
+    "113991275": {
+        "name": "SenseCAP Watcher W1-B",
+        "type": "Watcher"
+    },
+    "114993652": {
+        "name": "SenseCAP Watcher - Dev Version",
+        "type": "Watcher"
+    },
+    "114993650": {
+        "name": "SenseCAP Watcher -Voice Agent Version",
+        "type": "Watcher"
+    },
+    "100051523": {
+        "name": "SenseCAP Watcher -XIAOZHI -EN",
+        "type": "Watcher"
+    }
+}
