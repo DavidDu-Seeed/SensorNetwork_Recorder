@@ -18,7 +18,7 @@ elif command -v python &>/dev/null; then
 else
     echo
     echo "============================================================="
-    echo -e "\033[31m[ERROR] Python environment is not detected!\033[0m"
+    echo "[ERROR] Python environment is not detected!"
     echo "-------------------------------------------------------------"
     echo "Please install Python first, and add to PATH"
     echo "============================================================="
@@ -34,9 +34,9 @@ TARGET_SCRIPT="sensor_network_recorder.py"
 if [ ! -f "$TARGET_SCRIPT" ]; then
     echo
     echo "==============================================================================="
-    echo "\033[31m[ERROR] Can not find script: $TARGET_SCRIPT\033[0m"
+    echo "[ERROR] Can not find script: $TARGET_SCRIPT"
     echo "-------------------------------------------------------------------------------"
-    echo "Please make sure that the script and SNR_Launcher.bat are in the same directory"
+    echo "Please make sure that the script and SNR_Launcher.sh are in the same directory"
     echo "==============================================================================="
     echo
     read -n 1 -s -r -p "Press any key to exit..."
