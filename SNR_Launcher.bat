@@ -28,7 +28,7 @@ if %errorlevel% neq 0 (
 if not exist "sensor_network_recorder.py" (
     echo.
     echo ==================================================================================
-    echo [ERROR] Can not find script: sensor_network_recorder_5.py
+    echo [ERROR] Can not find script: sensor_network_recorder.py
     echo ----------------------------------------------------------------------------------
     echo Please make sure that the script and SNR_Launcher.bat are in the same directory
     echo ==================================================================================
@@ -42,7 +42,7 @@ if not exist "sensor_network_recorder.py" (
 cls
 echo [SYSTEM] Launching Sensor Network Recorder...
 
-python sensor_network_recorder_5.py
+python sensor_network_recorder.py
 
 echo.
 echo ===========================================================
