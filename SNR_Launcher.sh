@@ -6,7 +6,7 @@
 echo -ne "\033]0;Sensor Network Recorder Launcher\007"
 
 # 1. 切换到当前目录
-cd "$(dirname "\$0")"
+cd "$(dirname "$0")"
 
 # ==========================================
 # 2. 检查 Python 环境
